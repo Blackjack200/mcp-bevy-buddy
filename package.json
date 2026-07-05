@@ -6,7 +6,7 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "bevy-buddy": "./build/index.js"
+    "bevy-buddy": "./dist/index.js"
   },
   "files": [
     "dist",

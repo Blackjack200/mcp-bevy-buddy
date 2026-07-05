@@ -238,7 +238,7 @@ server.registerTool(
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("Weather MCP Server running on stdio");
+  console.error("bevy-buddy MCP server running on stdio");
 }
 
 main().catch((error) => {
